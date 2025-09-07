@@ -2,6 +2,13 @@
 
 An AI-powered Invoice Parser built with Streamlit and Google's Gemini API. This application allows users to extract structured data from invoice PDFs and images, with the ability to view and export the data in multiple formats.
 
+## 🎥 Demo video 
+
+
+https://github.com/user-attachments/assets/5454e0e3-c3f2-4559-ae8e-da1cfc6ef2a5
+
+
+
 ## ✨ Features
 
 - 📝 Extract data from PDF invoices and images
