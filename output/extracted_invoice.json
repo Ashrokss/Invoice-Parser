@@ -1,0 +1,15 @@
+{
+    "bill_to_name": "Musterkunde AG",
+    "bill_to_address": "Musterstr. 23, 12345 Musterstadt",
+    "invoice_number": "123100401",
+    "customer_number": "12345",
+    "invoice_date": "2024-03-01",
+    "invoice_period_start": "2024-02-01",
+    "invoice_period_end": "2024-02-29",
+    "gross_amount": 453.53,
+    "net_amount": 381.12,
+    "vat_amount": 72.41,
+    "iban": "DE29 1234 5678 9012 3456 78",
+    "bic": "GENODE51MIC",
+    "company_issuing_invoice": "CPB SOFTWARE (GERMANY) GMBH"
+}

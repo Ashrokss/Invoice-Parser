@@ -1,0 +1,7 @@
+google-genai
+gradio
+streamlit
+streamlit-option-menu
+streamlit-pdf-viewer
+xlsxwriter
+pymupdf
